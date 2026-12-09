@@ -1,0 +1,107 @@
+
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f5f7f8">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <title>Brush Timer</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/app.js" defer></script>
+</head>
+
+<body>
+  <main class="app-shell">
+
+    <header class="topbar">
+      <div class="brand-mark" aria-hidden="true">✳</div>
+      <div>
+        <p class="eyebrow">DAILY CARE</p>
+        <h1>Brush Timer</h1>
+      </div>
+      <button class="sound-toggle" type="button" aria-label="音の設定">
+        ♫ <span>音 ON</span>
+      </button>
+    </header>
+
+    <section class="mode-panel" aria-label="タイマーモード">
+      <div class="mode-options">
+        <button class="mode" type="button">
+          <strong>お急ぎ</strong>
+        </button>
+
+        <button class="mode selected" type="button" aria-pressed="true">
+          <strong>標準</strong>
+        </button>
+
+        <button class="mode" type="button">
+          <strong>じっくり</strong>
+        </button>
+      </div>
+    </section>
+
+    <section class="current-panel">
+
+      <div class="current-heading">
+        <div>
+          <p class="section-label">
+            NOW BRUSHING
+            <span class="step-number">01 / 16</span>
+          </p>
+          <h2>右下・噛み合わせ</h2>
+        </div>
+
+        <div class="zone-time">
+          <span>10</span>
+          <small>秒</small>
+        </div>
+      </div>
+
+      <div class="illustration-frame">
+        <img
+          class="area-image"
+          src="images/mouth-open.png"
+          alt="上下の歯列のイラスト"
+        >
+      </div>
+
+      <div class="overall-time">
+        <span>全体の残り時間</span>
+        <strong>02:40</strong>
+      </div>
+
+    </section>
+
+    <section class="progress-panel">
+      <div class="progress-heading">
+        <span class="section-label">PROGRESS</span>
+        <span>0 / 16 完了</span>
+      </div>
+
+      <div class="progress-grid" aria-label="16エリアの進捗">
+        <i class="active"></i><i></i><i></i><i></i>
+        <i></i><i></i><i></i><i></i>
+        <i></i><i></i><i></i><i></i>
+        <i></i><i></i><i></i><i></i>
+      </div>
+    </section>
+
+    <section class="controls" aria-label="タイマー操作">
+      <button class="primary-button" type="button">
+        ▶　スタート
+      </button>
+
+      <button class="secondary-button" type="button">
+        Ⅱ　一時停止
+      </button>
+
+      <button class="reset-button" type="button">
+        ↺
+      </button>
+    </section>
+
+  </main>
+</body>
+</html>
